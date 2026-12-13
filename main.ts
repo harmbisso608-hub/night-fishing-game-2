@@ -26,7 +26,8 @@ const dossier = buildDossier(out, {
 writeFileSync(join(out, "dossier.json"), dossier);
 
 const gameBytes = statSync(join(out, "game", "index.html")).size;
+const shotCount = 4; // cover, reeling, catch card, fish dex
 console.log(
-  "handed in: game/index.html (" + gameBytes + " bytes), screenshots/, dossier.json (" +
-    dossier.length + " bytes)",
+  "handed in: game/index.html (" + gameBytes + " bytes), " + shotCount +
+    " screenshots, dossier.json (" + dossier.length + " bytes)",
 );

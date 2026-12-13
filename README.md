@@ -25,6 +25,8 @@ fish surges, and do not let the line snap.
 ## Play
 
 Open `game/index.html` in any desktop browser. That is all.
+One full loop takes about a minute: cast, wait, strike, reel,
+sell, upgrade, cast deeper.
 
 ## Hand in
 
